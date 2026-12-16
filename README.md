@@ -20,10 +20,6 @@
 2. In the PrestaShop back office, go to **Modules > Module Manager**, find "Omnisend integration" and click **Install**.
 3. Open the module configuration page and connect your store with your Omnisend API key.
 
-## Cron
-
-The module exposes a cron endpoint (`controllers/front/cron.php`) used for periodic synchronization tasks. Configure a cron job on your server to call it with the secure token shown in the module configuration page.
-
 ## License
 
 Academic Free License 3.0 — see [LICENSE.md](LICENSE.md).
