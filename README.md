@@ -17,7 +17,7 @@
 ## Installation
 
 1. Copy the module contents into a `promnisend` folder inside your PrestaShop `modules` directory (or install the zipped module via the back office).
-2. In the PrestaShop back office, go to **Modules > Module Manager**, find "Omnisend integration" and click **Install**.
+2. In the PrestaShop back office, go to **Modules > Module Manager** (PrestaShop 1.7+) or **Modules > Modules and Services** (PrestaShop 1.6), find "Omnisend integration" and click **Install**.
 3. Open the module configuration page and connect your store with your Omnisend API key.
 
 ## License
